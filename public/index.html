@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BrightBridge — Parent &amp; Teacher Academic Portal</title>
+  <meta name="description" content="Centralized real-time academic portal connecting teachers and parents with live marks, attendance, homework, performance reports, and messaging." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%233B5BDB'/%3E%3Cpath d='M7 19c4-7 14-7 18 0M11 22c2.5-3.5 7.5-3.5 10 0' stroke='white' stroke-width='2.4' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='16' cy='10.5' r='2.5' fill='%2374C0FC'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div id="app" aria-live="polite">
+    <div class="boot-loader">
+      <div class="boot-spinner"></div>
+      <p>Loading BrightBridge Portal…</p>
+    </div>
+  </div>
+  <div id="modal-root" aria-live="assertive"></div>
+  <div id="toast-root" class="toast-stack" role="status" aria-live="polite"></div>
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>

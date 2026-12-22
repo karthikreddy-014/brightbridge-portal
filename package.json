@@ -1,0 +1,12 @@
+{
+  "name": "brightbridge-portal",
+  "version": "1.0.0",
+  "description": "Centralized Parent-Teacher Academic Progress Portal with real-time updates",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
